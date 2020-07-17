@@ -1,5 +1,5 @@
 ### 技術スタック
-* JavaScript
+* TypeScript
 * React
 * Next.js
 * Firebase
