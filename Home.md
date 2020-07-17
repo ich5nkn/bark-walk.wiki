@@ -3,6 +3,7 @@
 * React
 * Next.js
 * Firebase
+* Material-UI
 
 ### 開発の進め方
 * ページを領域に分解して、担当者を割り振って開発を進める
