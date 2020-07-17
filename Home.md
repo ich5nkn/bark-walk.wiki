@@ -1,3 +1,5 @@
+### 技術スタック
+
 ### 開発の進め方
 * ページを領域に分解して、担当者を割り振って開発を進める
   * Figmaを参照： https://www.figma.com/file/bFc8pCcPziE8TrdKYevJa9/Bark-Walk?node-id=132%3A17
